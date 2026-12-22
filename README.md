@@ -1,10 +1,6 @@
 # Mirasvit Ultimate Search Integration
 
-## Description
-
-This extension adds partial Mirasvit Ultimate Search integration.
-
-The `TypeAhead` feature and the `Full Size` autocomplete layout are not supported.
+Tested on `mirasvit/module-search-ultimate:2.10.1`
 
 ## Installation
 
