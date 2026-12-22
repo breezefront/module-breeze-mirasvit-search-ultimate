@@ -1,0 +1,40 @@
+@theme__color__primary: @color__brand;
+@secondary__color: ~"var(--color-neutral-300)";
+@text__color__intense: ~"var(--color-neutral-800)";
+@text__color__muted: ~"var(--color-neutral-500)";
+@page__background-color: ~"var(--body-bg)";
+@panel__background-color: ~"var(--body-bg)";
+@focus__color: ~"var(--color-brand)";
+@border-color__base: ~"var(--color-neutral-300)";
+@error__color: @danger__color;
+@link__hover__color: @link__color;
+
+.lib-clearfix {}
+
+@import 'Mirasvit_Search::css/source/_module.less';
+@import 'Mirasvit_SearchAutocomplete::css/source/_module.less';
+
+.mst-dd-eyebrow,
+.mst-dd-chip,
+.mst-dd-card .mst-dd-card__desc,
+.mst-dd-card .mst-dd-reviews,
+.mst-dd-pricecol .action.primary.small,
+.mst-dd-pricecol .mst__choose_options,
+.mst-dd-card .to_cart_message {
+    font-size: var(--font-size-sm);
+    line-height: var(--line-height-sm);
+}
+.mst-dd-viewall,
+.mst-dd-sectitle__name,
+.mst-dd-sectitle__count,
+.mst-dd-card .mst-dd-card__title,
+.mst-dd-pricecol .price {
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-base);
+}
+.mst_categorySearch_searchIcon {
+    padding-inline: 15px;
+}
+input#form-category-search_input {
+    padding: 6px 6px 6px 48px
+}
